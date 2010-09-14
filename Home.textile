@@ -82,4 +82,4 @@ $ python t/post.py
 
 h2. TROUBLESHOOTING
 
-If anything goes wrong, please email the MongoDB "user list.":http://groups.google.com/group/mongodb-user
+If anything goes wrong, please email the MongoDB "user list":http://groups.google.com/group/mongodb-user or file an "issue":http://github.com/kchodorow/sleepy.mongoose/issues.
