@@ -1,0 +1,25 @@
+h3. Usage
+
+bc. http://localhost:27080/dbname/_cmd
+
+h3. Description
+
+Runs a database command.
+
+h3. Request Type
+
+POST
+
+h3. Required Arguments
+
+* @cmd=cmd_obj@ (object)
+
+h3. Return Values
+
+Returns the database response.
+
+h3. Example
+
+Drop the 'bar' collection in the 'foo' database:
+
+bc. $ curl --data 'cmd={"drop" : "bar"}' 'http://localhost:27080/foo/_cmd'
