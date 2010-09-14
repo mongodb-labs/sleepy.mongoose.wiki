@@ -23,7 +23,7 @@ Command line flags:
 
 h2. USING SLEEPY.MONGOOSE
 
-There is a quick tutorial you can use to get started on "my blog.".http://www.snailinaturtleneck.com/blog/2010/02/22/sleepy-mongoose-a-mongodb-rest-interface/
+There is a quick tutorial you can use to get started on "my blog.":http://www.snailinaturtleneck.com/blog/2010/02/22/sleepy-mongoose-a-mongodb-rest-interface/
 
 Sleepy.Mongoose only uses GETs and POSTs right now.
 
@@ -78,4 +78,4 @@ $ python t/post.py
 
 h2. TROUBLESHOOTING
 
-If anything goes wrong, please email the MongoDB "user list.".http://groups.google.com/group/mongodb-user
+If anything goes wrong, please email the MongoDB "user list.":http://groups.google.com/group/mongodb-user
