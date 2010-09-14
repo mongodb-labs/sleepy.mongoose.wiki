@@ -18,8 +18,12 @@ h3. Return Values
 
 Returns the database response.
 
-h3. Example
+h3. Example: Dropping a Collection
 
 Drop the 'bar' collection in the 'foo' database:
 
 bc. $ curl --data 'cmd={"drop" : "bar"}' 'http://localhost:27080/foo/_cmd'
+
+h3. Example: Group By
+
+bc. $ curl --data 'cmd={"group" : {"ns" : "geo", "$reduce" : "function(obj, prev) {}", "key" : {"x" : 1}, "initial" : {"count":0}}}' http://localhost:27080/test/_cmd
