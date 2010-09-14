@@ -48,3 +48,32 @@ bc. http://localhost:27080/website/users/_find?criteria=%7B%22x%22%20%3A%201%7D
 h3. Warning: Picky JSON Formatting Ahead
 
 @{'x' : 1}@ is valid JSON, but unfortunately, the Python JSON parser doesn't think so. You must always use double quotes around keys, e.g., this is valid: @{"x" : 1}@.
+
+h2. NEXT STEPS
+
+* [[Hello, world!]]
+* [[Connecting]]
+* [[Inserting]]
+* [[Removing]]
+* [[Querying]]
+* [[Database Commands]]
+
+h2. TODO
+
+Honey bunches of helpers: _ensure_index, listing databases, listing collections, dropping things
+Handlers to get $oid, $date, etc. into a proper BSON types
+
+h2. TESTS
+
+To run the tests, you must install restclient:
+
+bc. $ easy_install restclient
+
+Then run:
+
+bc. $ python t/get.py
+$ python t/post.py
+
+h2. TROUBLESHOOTING
+
+If anything goes wrong, please email the MongoDB "user list.".http://groups.google.com/group/mongodb-user
