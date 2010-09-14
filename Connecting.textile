@@ -2,15 +2,15 @@ h3. Usage
 
 bc. http://localhost:27080/_connect
 
-h3. Request Type
-
-POST
-
 h3. Description
 
 Creates a connection to the database server. No database or collection name is necessary.
 
 If no arguments are given, it tries to connect to "localhost:27017".
+
+h3. Request Type
+
+POST
 
 h3. Optional Arguments
 
