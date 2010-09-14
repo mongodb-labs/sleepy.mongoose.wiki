@@ -4,7 +4,7 @@ bc. http://localhost:27080/dbname/cname/_find
 
 h3. Description
 
-Query for documents.
+Query for documents.  See also [[Getting More Results]].
 
 h3. Request Type
 
