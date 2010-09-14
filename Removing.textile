@@ -1,0 +1,26 @@
+h3. Usage
+
+bc. http://localhost:27080/dbname/cname/_remove
+
+h3. Description
+
+Removes documents from a collection.
+
+h3. Request Type
+
+POST
+
+h3. Optional Arguments
+
+* @criteria=criteria_for_removal@ (object)
+* @safe=bool@ (1 or 0)
+
+h3. Return Values
+
+bc. {"ok" : 1}
+
+h3. Example
+
+Remove all documents where the "x" field is 2.
+
+bc. $ curl --data 'criteria={"x":2}' 'http://localhost:27080/foo/bar/_remove'
