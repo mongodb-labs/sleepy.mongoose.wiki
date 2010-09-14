@@ -1,6 +1,6 @@
 h3. Usage
 
-http://localhost:27080/_more
+bc. http://localhost:27080/_more
 
 h3. Description
 
