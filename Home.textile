@@ -2,7 +2,7 @@ sleepy.mongoose is a REST interface for MongoDB.
 
 h2. PREREQUISITES
 
-* MongoDB, which can be downloaded from "http://www.mongodb.org".http://www.mongodb.org
+* MongoDB, which can be downloaded from "http://www.mongodb.org":http://www.mongodb.org
 * You'll need to install some Python packages, if you don't have them already.  sleepy.mongoose uses Pymongo, the MongoDB python driver (version 1.4 or greater required). It also requires OpenSSL. You can install these with easy_install:
 
 bc. $ sudo easy_install pymongo pyOpenSSL
