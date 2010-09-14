@@ -29,7 +29,7 @@ Connecting to a mongod server running locally on port 27017.
 
 bc. $ curl --data server=localhost:27017 'http://localhost:27080/_connect'
 
-h3. Advanced Usage
+h3. Multiple Connections
 
 sleepy.mongoose can create multiple connections to the same (or different) database servers by labelling each connection. If no name parameter is passed to _connect, the connection is labelled "default" and that connection is used in subsequent commands (that do not specify a name).
 
