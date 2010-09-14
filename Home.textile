@@ -7,7 +7,7 @@ h2. PREREQUISITES
 
 bc. $ sudo easy_install pymongo pyOpenSSL
 
-* Sleepy.Mongoose only works with Python 2.5 and higher.
+Note: sleepy.mongoose only works with Python 2.5 and higher.
 
 h2. GETTING STARTED
 
