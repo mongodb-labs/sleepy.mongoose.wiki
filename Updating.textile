@@ -1,6 +1,6 @@
 h3. Usage
 
-http://localhost:27080/dbname/cname/_update
+bc. http://localhost:27080/dbname/cname/_update
 
 h3. Description
 
