@@ -1,0 +1,40 @@
+h3. Usage
+
+http://localhost:27080/dbname/cname/_update
+
+h3. Description
+
+Updates an existing document.
+
+h3. Request Types
+
+POST
+
+h3. Arguments
+
+Required arguments:
+
+* @criteria=criteria_for_update@ (object)
+* @newobj=modifications@ (object)
+
+Optional arguments:
+
+* @upsert=bool@
+* @multi=bool@
+* @safe=bool@
+
+h3. Return Values
+
+If safe is false:
+
+bc. {"ok" : 1}
+
+If safe is true:
+
+bc. {"ok" : X, "n" : N, "err" : msg_or_null}
+
+h3. Example
+
+Incrementing a field.
+
+bc. $ curl --data 'criteria={"x":1}&newobj={"$inc":{"x":1}}' 'http://localhost:27080/foo/bar/_update'
