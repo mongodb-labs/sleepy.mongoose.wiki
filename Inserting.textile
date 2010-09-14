@@ -1,0 +1,44 @@
+h3. Usage
+
+bc. http://localhost:27080/dbname/cname/_insert
+
+h3. Description
+
+Inserts one or more documents into a collection.
+
+h3. Request Type
+
+POST
+
+h3. Arguments
+
+Required arguments:
+
+* @docs=array_of_docs@ (array of objects)
+
+Optional arguments:
+
+* @safe=boolean@ (0 or 1)
+
+h3. Return Values
+
+bc. {
+    "status" : {
+        "ok" : 1,
+        "err" : null,
+        "n" : 0
+    }
+    "oids" : [
+        {"$oid" : doc1_id},
+        {"$oid" : doc2_id},
+        ...
+    ]
+}
+
+@docX_id@ is a string representation of the inserted id, e.g., "4b9fad111d41c82cae000000". The "status" field will only be included if you specify "safe".
+
+h3. Example
+
+Inserting two documents (@{"x" : 2}@ and @{"x" : 3}@) into the namespace foo.bar.
+
+bc. $ curl --data 'docs=[{"x":2},{"x":3}]' 'http://localhost:27080/foo/bar/_insert'
