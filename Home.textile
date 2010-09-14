@@ -55,13 +55,15 @@ h2. NEXT STEPS
 * [[Connecting]]
 * [[Inserting]]
 * [[Removing]]
+* [[Updating]]
 * [[Querying]]
+* [[Getting More Results]]
 * [[Database Commands]]
 
 h2. TODO
 
-Honey bunches of helpers: _ensure_index, listing databases, listing collections, dropping things
-Handlers to get $oid, $date, etc. into a proper BSON types
+* Honey bunches of helpers: _ensure_index, listing databases, listing collections, dropping things
+* Handlers to get $oid, $date, etc. into a proper BSON types
 
 h2. TESTS
 
