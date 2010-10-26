@@ -51,7 +51,7 @@ bc. http://localhost:27080/website/users/_find?criteria=%7B%22x%22%20%3A%201%7D
 
 h3. Warning: Picky JSON Formatting Ahead
 
-@{'x' : 1}@ is valid JSON, but unfortunately, the Python JSON parser doesn't think so. You must always use double quotes around keys, e.g., this is valid: @{"x" : 1}@.
+@{'x' : 1}@ is not valid JSON.  The Python JSON parser won't allow single quotes (or no quotes) around key names: you must always use double quotes around keys.  For example, this is valid: @{"x" : 1}@.
 
 h2. NEXT STEPS
 
