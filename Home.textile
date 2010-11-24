@@ -53,6 +53,18 @@ h3. Warning: Picky JSON Formatting Ahead
 
 @{'x' : 1}@ is not valid JSON.  The Python JSON parser won't allow single quotes (or no quotes) around key names: you must always use double quotes around keys.  For example, this is valid: @{"x" : 1}@.
 
+Also, types that you are used to using in other drivers (e.g., Dates) are not part of JSON, so they have to be represented in a special way.  See http://www.mongodb.org/display/DOCS/Mongo+Extended+JSON.  
+
+Example:
+
+In the shell, you might write:
+
+bc. {date : new Date()}
+
+Date() is not part of JSON, so in Sleepy.Mongoose, you must write:
+
+bd. {date : {$date : _ms_since_epoch}}
+
 h2. NEXT STEPS
 
 * [[Hello, world!]]
