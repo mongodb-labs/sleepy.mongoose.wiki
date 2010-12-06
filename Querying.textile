@@ -17,7 +17,7 @@ h3. Optional Arguments
 * @sort=sort_fields@ (object)
 * @skip=num@ (number)
 * @limit=num@ (number)
-* @explain=true
+* @explain=true@
 * @batch_size=num_to_return@ (number)
 
 h3. Return Values
