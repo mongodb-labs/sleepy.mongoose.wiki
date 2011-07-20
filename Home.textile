@@ -76,6 +76,10 @@ h2. NEXT STEPS
 * [[Getting More Results]]
 * [[Database Commands]]
 
+h2. JQUERY
+
+You can find useful and very simple jquery plugin "here":http://plugins.jquery.com/project/jquery-sleepy-mongoose, it will also be useful if you want to make your own jquery code to use with jstree or other jquery plugins
+
 h2. TODO
 
 * Honey bunches of helpers: _ensure_index, listing databases, listing collections, dropping things
