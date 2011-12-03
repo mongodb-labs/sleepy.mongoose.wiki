@@ -35,3 +35,5 @@ h3. Example: Find with Sort
 Find all documents in the foo.bar namespace and sort by x descending
 
 bc. $ curl -X GET 'http://localhost:27080/foo/bar/_find?sort=%7B%22x%22%3A-1%7D'
+
+Decoded, we're really requesting http://localhost:27080/foo/bar/_find?sort={"x":-1}
