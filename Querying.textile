@@ -30,6 +30,12 @@ Find all documents in the foo.bar namespace.
 
 bc. $ curl -X GET 'http://localhost:27080/foo/bar/_find'
 
+h3. Example: Find on ObjectId
+
+Find document with object id "4f8c6f05db61e2a72600001d".
+
+bc. $ curl -X GET 'http://localhost:27080/foo/bar/_find?criteria={"_id":{"$oid":"4f8c6f05db61e2a72600001d"}}'
+
 h3. Example: Find with Sort
 
 Find all documents in the foo.bar namespace and sort by x descending
