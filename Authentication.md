@@ -16,8 +16,8 @@ h3. Arguments
 
 Required arguments:
 
-* @username=username@ (string)
-* @password=password@ (string)
+* `username=username` (string)
+* `password=password` (string)
 
 Optional arguments:
 
