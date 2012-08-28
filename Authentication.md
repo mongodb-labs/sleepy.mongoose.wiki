@@ -1,18 +1,18 @@
-h3. Usage
+### Usage
 
     http://localhost:27080/dbname/_authenticate
 
-h3. Description
+### Description
 
 Authenticates a connection.  Authentication is required before sending any reads or writes to a database started with `--auth` or `--keyFile`.  
 
 Once a connection is authenticated, it will remain authenticated until it is closed.  Thus, reads and writes can be run normally.
 
-h3. Request Types
+### Request Types
 
 POST
 
-h3. Arguments
+### Arguments
 
 Required arguments:
 
@@ -23,7 +23,7 @@ Optional arguments:
 
 None.
 
-h3. Return Values
+### Return Values
 
 On success:
 
@@ -31,7 +31,7 @@ On success:
 
 On failure, an error message will be returned.
 
-h3. Example
+### Example
 
 Logging into the `foo` database.
 
