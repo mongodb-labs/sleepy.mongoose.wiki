@@ -35,7 +35,7 @@ On failure, an error message will be returned.
 
 Logging into the `foo` database.
 
-    $ curl --data 'username=someUser&password=mySecretPassword' 'http://localhost:27080/foo'
+    $ curl --data 'username=someUser&password=mySecretPassword' 'http://localhost:27080/foo/_authenticate'
     {"ok" : 1}
     $ # now this will work:
     $ curl --data 'docs=[{"x":1}]' 'http://localhost:27080/foo/bar/_insert'
