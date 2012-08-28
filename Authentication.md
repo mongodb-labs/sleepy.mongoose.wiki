@@ -1,3 +1,5 @@
+*Note: authenticating is only required if you're using MongoDB with authentication enabled.*
+
 ### Usage
 
     http://localhost:27080/dbname/_authenticate
