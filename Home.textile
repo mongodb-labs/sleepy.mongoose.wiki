@@ -5,7 +5,7 @@ h2. PREREQUISITES
 * MongoDB, which can be downloaded from "http://www.mongodb.org":http://www.mongodb.org
 * Pymongo, the MongoDB python driver (version 1.9 or greater). You can install this with @easy_install@:
 
-bc. $ sudo easy_install pymongo
+bc. $ sudo easy_install pymongo==2.7
 
 There is also experimental SSL support in the current master (not version 0.01).  To use it, you must install the Python OpenSSL package:
 
