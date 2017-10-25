@@ -1,3 +1,7 @@
+⚠️ **NOTE: This project is no longer maintained. The last code commit was in June, 2012.** ⚠️ 
+
+***
+
 sleepy.mongoose is a REST interface for MongoDB.
 
 h2. PREREQUISITES
@@ -26,8 +30,6 @@ Command line flags:
 * @-d@ or @--docroot@ allows you to specify the location of your files. Defaults to the sleepy.mongoose directory
 
 h2. USING SLEEPY.MONGOOSE
-
-There is a quick tutorial you can use to get started on "my blog.":http://www.snailinaturtleneck.com/blog/2010/02/22/sleepy-mongoose-a-mongodb-rest-interface/
 
 Sleepy.Mongoose only uses GETs and POSTs right now.
 
@@ -96,7 +98,3 @@ Then run:
 
 bc. $ python t/get.py
 $ python t/post.py
-
-h2. TROUBLESHOOTING
-
-If anything goes wrong, please email the MongoDB "user list":http://groups.google.com/group/mongodb-user or file an "issue":http://github.com/10gen-labs/sleepy.mongoose/issues.
